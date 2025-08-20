@@ -1,0 +1,41 @@
+# ResourceMonitor Configuration File
+# All messages and options are in English
+
+# General plugin settings
+update-tick: 20 # How often the GUI updates (in server ticks, 20 ticks = 1 second)
+default-gui-title: "Server Resource Monitor"
+
+# GUI settings
+gui:
+  rows: 3
+  show-cpu: true
+  show-ram: true
+  show-tps: true
+  show-entities: true
+  show-chunks: true
+  show-top-plugins: true # Show plugins using most RAM/CPU
+  max-top-plugins: 5
+
+# Messages
+messages:
+  gui-opened: "§aResource Monitor GUI opened!"
+  gui-closed: "§aResource Monitor GUI closed!"
+  reload-success: "§aResourceMonitor configuration reloaded successfully!"
+  reload-fail: "§cFailed to reload configuration!"
+  no-permission: "§cYou don't have permission to use this command!"
+
+# Permissions
+permissions:
+  view: "chridev.resourcemonitor.use"
+  reload: "chridev.resourcemonitor.reload"
+
+# Formatting options
+format:
+  cpu-bar-length: 20 # Length of the CPU usage bar in the GUI
+  ram-bar-length: 20 # Length of the RAM usage bar in the GUI
+  bar-symbol-filled: "█"
+  bar-symbol-empty: "░"
+
+# Optional: plugin filtering (ignore certain plugins in top plugins list)
+ignore-plugins:
+  - "ResourceMonitor"

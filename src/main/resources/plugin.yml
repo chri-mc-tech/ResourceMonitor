@@ -1,0 +1,20 @@
+name: ResourceMonitor
+version: '1.0.0'
+main: com.chridev.resourceMonitor.ResourceMonitor
+api-version: '1.21'
+description: Monitors server RAM, CPU, entities, and chunks in real-time
+
+commands:
+  resourcemonitor:
+    description: Opens the server resource monitor GUI or manages the plugin
+    usage: /resourcemonitor [gui|reload]
+    permission: chridev.resourcemonitor.use
+    permission-message: "§cYou don't have permission to use ResourceMonitor!"
+
+permissions:
+  chridev.resourcemonitor.use:
+    description: Permission to use the ResourceMonitor GUI
+    default: op
+  chridev.resourcemonitor.reload:
+    description: Permission to reload the ResourceMonitor configuration
+    default: op
